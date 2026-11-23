@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Mood</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg_main">
+        <div class="txt">
+            <h2>Every Weather Has Its Own Happiness</h2>
+            <h3>날씨를 확인하고 오늘만의 작은 행복을 발견해 보세요</h3>
+
+        </div>
+        <button class="goBtn">GO</button>
+    </div>
+    <div class="bg">
+        <div class="txt">
+            <h3>Which city are you curious about?</h3>
+            <div class="find">
+                <input id="user" placeholder="Find your city" onkeypress="if(event.keyCode==13) {enter();}">
+                <button id="enBtn" onclick="enter()">Search</button>
+            </div>
+            <div id="result">The Sky Of <span id="cityName"></span></div>
+            <h4>Current Weather</h4>
+            <button onclick="getLocation()">Current Location</button>
+            <button onclick="weather1(`seoul`)">SEOUL</button>
+            <button onclick="weather1(`jeonju`)">JEONJU</button>
+            <button onclick="weather1(`incheon`)">INCHEON</button>
+            <button onclick="weather1(`jeju`)">JEJU</button>
+            <button onclick="weather1(`pohang`)">POHANG</button>
+        </div>
+        <ul>
+            <li>
+                <img>
+                <p></p>
+                <div class="temp"></div>
+            </li>
+            <li>
+                <img>
+                <p></p>
+                <div class="temp"></div>
+            </li>
+            <li>
+                <img>
+                <p></p>
+                <div class="temp"></div>
+            </li>
+            <li>
+                <img>
+                <p></p>
+                <div class="temp"></div>
+            </li>
+            <li>
+                <img>
+                <p></p>
+                <div class="temp"></div>
+            </li>
+            <li>
+                <img>
+                <p></p>
+                <div class="temp"></div>
+            </li>
+            <li>
+                <img>
+                <p></p>
+                <div class="temp"></div>
+            </li>
+        </ul>
+
+    </div>
+
+
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="custom.js"></script>
+</body>
+
+</html>
