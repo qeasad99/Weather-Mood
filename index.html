@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather Mood</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -16,12 +17,14 @@
             <h3>날씨를 확인하고 오늘만의 작은 행복을 발견해 보세요</h3>
 
         </div>
-        <button class="goBtn">GO</button>
+        <!-- <button class="goBtn">GO</button> -->
+        <button type="button" class="btn-subtle theme-primary" id="goBtn">GO</button>
     </div>
-    <div class="bg">
+    <!-- <div class="bg">
         <div class="txt">
             <h3>Which city are you curious about?</h3>
             <div class="find">
+               
                 <input id="user" placeholder="Find your city" onkeypress="if(event.keyCode==13) {enter();}">
                 <button id="enBtn" onclick="enter()">Search</button>
             </div>
@@ -33,6 +36,40 @@
             <button onclick="weather1(`incheon`)">INCHEON</button>
             <button onclick="weather1(`jeju`)">JEJU</button>
             <button onclick="weather1(`pohang`)">POHANG</button>
+        </div> -->
+    <div class="bg">
+        <div class="txt">
+            <h3>Which city are you curious about?</h3>
+
+            <div class="find d-flex gap-2">
+                <input type="text" id="user" class="form-control" placeholder="Find your city"
+                    onkeypress="if(event.keyCode==13) {enter();}">
+
+                <button type="button" class="btn btn-primary" id="enBtn" onclick="enter()">Search</button>
+            </div>
+
+            <div id="result">
+                The Sky Of <span id="cityName"></span>
+            </div>
+
+            <h4>Current Weather</h4>
+
+            <!-- <div class="city-buttons">
+                <button type="button" class="btn btn-outline-primary" onclick="getLocation()">Current Location</button>
+                <button type="button" class="btn btn-outline-primary" onclick="weather1('seoul')">SEOUL</button>
+                <button type="button" class="btn btn-outline-primary" onclick="weather1('jeonju')">JEONJU</button>
+                <button type="button" class="btn btn-outline-primary" onclick="weather1('incheon')">INCHEON</button>
+                <button type="button" class="btn btn-outline-primary" onclick="weather1('jeju')">JEJU</button>
+                <button type="button" class="btn btn-outline-primary" onclick="weather1('pohang')">POHANG</button>
+            </div> -->
+            <div class="city-buttons">
+                <button type="button" class="btn btn-outline-primary" onclick="getLocation()">Current Location</button>
+                <button type="button" class="btn btn-outline-primary" onclick="selectCity('SEOUL')">SEOUL</button>
+                <button type="button" class="btn btn-outline-primary" onclick="selectCity('JEONJU')">JEONJU</button>
+                <button type="button" class="btn btn-outline-primary" onclick="selectCity('INCHEON')">INCHEON</button>
+                <button type="button" class="btn btn-outline-primary" onclick="selectCity('JEJU')">JEJU</button>
+                <button type="button" class="btn btn-outline-primary" onclick="selectCity('POHANG')">POHANG</button>
+            </div>
         </div>
         <ul>
             <li>
@@ -71,8 +108,10 @@
                 <div class="temp"></div>
             </li>
         </ul>
-
     </div>
+
+
+
 
 
     <script src="js/jquery-4.0.0.min.js"></script>
