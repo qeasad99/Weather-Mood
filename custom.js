@@ -149,7 +149,7 @@ function changeBg(temp, description) {
         setMessage("오늘은 조금 천천히 움직여도 괜찮아요. 미뤄뒀던 작은 취미를 시작해 보는 건 어떨까요?", "홈카페, 그림 그리기, 식물 가꾸기");
 
     } else if (temp >= 30) {
-        bg.style.backgroundImage = "url('img/hot_2.jpeg')";
+        bg.style.backgroundImage = "url('img/hot_4.png')";
         setMessage("뜨거운 햇살이 내리쬐는 날이에요. 잠시 여유를 갖고 시원한 곳에서 나만의 즐거움을 찾아보세요.", "수영, 빙수 먹기, 실내 전시 구경");
 
     } else if (temp >= 20) {
@@ -165,7 +165,7 @@ function changeBg(temp, description) {
         setMessage("공기가 제법 차가워졌어요. 따뜻한 옷을 챙겨 입고 소소한 행복으로 하루를 채워보세요.", "따뜻한 차 마시기, 독서, 홈베이킹");
 
     } else {
-       bg.style.backgroundImage = "url('img/snow_2.png')";
+        bg.style.backgroundImage = "url('img/snow_2.png')";
         setMessage("하얗게 쌓이는 눈을 바라보며 따뜻한 음료 한 잔을 즐겨보세요", "따뜻한 디저트, 겨울 풍경 사진 찍기, 캐럴듣기");
     }
 }
