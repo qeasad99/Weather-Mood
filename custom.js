@@ -142,7 +142,7 @@ function changeBg(temp, description) {
 
     } else if (description.includes("눈")) {
         bg.style.backgroundImage = "url('img/snow_2.png')";
-        setMessage("하얗게 쌓이는 눈을 바라보며 따뜻한 음료 한 잔을 즐겨보세요", "따뜻한 디저트, 사진 찍기, 산책");
+        setMessage("하얗게 쌓이는 눈을 바라보며 따뜻한 음료 한 잔을 즐겨보세요", "따뜻한 디저트, 겨울 풍경 사진 찍기, 캐럴듣기");
 
     } else if (description.includes("구름")) {
         bg.style.backgroundImage = "url('img/cloudy_2.jpg')";
@@ -165,8 +165,8 @@ function changeBg(temp, description) {
         setMessage("공기가 제법 차가워졌어요. 따뜻한 옷을 챙겨 입고 소소한 행복으로 하루를 채워보세요.", "따뜻한 차 마시기, 독서, 홈베이킹");
 
     } else {
-        bg.style.backgroundImage = "url('img/snow_2.png')";
-        setMessage("창밖에 내리는 빗소리에 귀 기울이며 잠시 여유를 가져보세요. 차분한 분위기 속에서 나만의 시간을 보내기 좋아요.", "재즈 음악 듣기, 영화 감상");
+       bg.style.backgroundImage = "url('img/snow_2.png')";
+        setMessage("하얗게 쌓이는 눈을 바라보며 따뜻한 음료 한 잔을 즐겨보세요", "따뜻한 디저트, 겨울 풍경 사진 찍기, 캐럴듣기");
     }
 }
 // // 배경이미지 변경
